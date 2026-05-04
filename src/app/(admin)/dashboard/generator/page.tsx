@@ -382,8 +382,6 @@ export default function GeneratorPage() {
               </div>
             )}
             
-            {/* Background Grain/Noise for texture */}
-            <div className="absolute inset-0 pointer-events-none opacity-[0.03] bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"></div>
           </div>
         </div>
       </div>

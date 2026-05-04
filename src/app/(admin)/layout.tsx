@@ -17,6 +17,7 @@ export default function AdminLayout({
 
   useEffect(() => {
     const checkAuth = () => {
+      if (typeof window === 'undefined') return;
       const token = localStorage.getItem('token');
       const user = localStorage.getItem('user');
 
