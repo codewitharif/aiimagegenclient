@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Wand2, Mail, Lock, ArrowRight, Share2, Globe, User, Loader2, AlertCircle } from 'lucide-react';
+import { Wand2, Mail, Lock, ArrowRight, User, Loader2, AlertCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/navigation';
 
@@ -146,22 +146,6 @@ export default function RegisterPage() {
               )}
             </button>
           </form>
-
-          <div className="relative my-7 text-center">
-            <div className="absolute inset-0 flex items-center"><div className="w-full border-t border-slate-100"></div></div>
-            <span className="relative px-3 bg-white text-[10px] font-bold text-slate-400 uppercase tracking-widest">Or sign up with</span>
-          </div>
-
-          <div className="grid grid-cols-2 gap-3">
-            <button className="flex items-center justify-center gap-2 py-2.5 border border-slate-200 rounded-2xl hover:bg-slate-50 transition-colors text-xs font-bold text-slate-700">
-              <Globe size={16} className="text-rose-500" />
-              Google
-            </button>
-            <button className="flex items-center justify-center gap-2 py-2.5 border border-slate-200 rounded-2xl hover:bg-slate-50 transition-colors text-xs font-bold text-slate-700">
-              <Share2 size={16} />
-              GitHub
-            </button>
-          </div>
 
           <p className="mt-7 text-center text-xs text-slate-500 font-medium">
             Already have an account? {' '}
